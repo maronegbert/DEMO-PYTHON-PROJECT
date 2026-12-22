@@ -1,0 +1,3 @@
+name="Demo"
+
+print(name)
